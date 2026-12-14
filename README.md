@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **34** digests · **172** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **35** digests · **181** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:50 | 9 | [2026-12-14_1650.md](2026-12-14_1650.md) | Eddie Washington, Operating Partner at Touring Capital – Interview Series |
 | 16:20 | 6 | [2026-12-14_1620.md](2026-12-14_1620.md) | Blocking AI from cryptography research could backfire on cybersecurity, expert argues |
 | 16:02 | 7 | [2026-12-14_1602.md](2026-12-14_1602.md) | Stack Overflow’s boss insists it isn’t dying |
 | 15:40 | 4 | [2026-12-14_1540.md](2026-12-14_1540.md) | South Korea launches free, government-backed AI service to rival ChatGPT |
