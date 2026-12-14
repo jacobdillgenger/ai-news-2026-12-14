@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **20** digests · **75** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **21** digests · **84** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:21 | 9 | [2026-12-14_1121.md](2026-12-14_1121.md) | Kontrolle statt Wachstum: Ermittlungen in Shanghai verunsichern Chinas KI-Branche |
 | 10:53 | 1 | [2026-12-14_1053.md](2026-12-14_1053.md) | Aus Firmware: KI-Agent extrahiert ein Dutzend HDCP-Schlüssel |
 | 10:35 | 6 | [2026-12-14_1035.md](2026-12-14_1035.md) | Независимый исследователь ИИ объявил о достижении AGI |
 | 10:19 | 2 | [2026-12-14_1019.md](2026-12-14_1019.md) | Исправлены десятки уязвимостей: Samsung выпустила важное обновление One UI 9 для Galaxy S… |
