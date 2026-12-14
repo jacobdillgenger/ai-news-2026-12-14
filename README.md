@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **42** digests · **256** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **43** digests · **267** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:03 | 11 | [2026-12-14_2003.md](2026-12-14_2003.md) | OpenAI claims ChatGPT will use your computer faster than you can with Skydive |
 | 19:36 | 15 | [2026-12-14_1936.md](2026-12-14_1936.md) | Dario Amodei Admits Top AI Labs Have No Idea How Frontier Models Actually Work |
 | 19:18 | 15 | [2026-12-14_1918.md](2026-12-14_1918.md) | Apple is delaying Siri Recap and Live Rewind |
 | 18:49 | 10 | [2026-12-14_1849.md](2026-12-14_1849.md) | Учёные за 7 дней получили клетки, способные восстанавливать миелин в человеческом мозге |
