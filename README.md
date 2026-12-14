@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **7** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **8** digests · **20** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:38 | 2 | [2026-12-14_0638.md](2026-12-14_0638.md) | Samsung включила 5G на своих смартфонах в России: теперь он работает у «Билайна», МТС, «М… |
 | 06:11 | 2 | [2026-12-14_0611.md](2026-12-14_0611.md) | ‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets with O… |
 | 05:52 | 3 | [2026-12-14_0552.md](2026-12-14_0552.md) | Anthropic boss says 'we don't know how' AI models work |
 | 05:27 | 5 | [2026-12-14_0527.md](2026-12-14_0527.md) | Neue Mobilfunk-Technologie: Telekom schaltet KI-Assistenten in Handytelefonate |
