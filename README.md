@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **47** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **52** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:44 | 5 | [2026-12-14_0844.md](2026-12-14_0844.md) | Глобальный сбой произошёл в работе WhatsApp, I\*\*\*\*\*\*\*m и других сервисов M\*\*a |
 | 08:21 | 4 | [2026-12-14_0821.md](2026-12-14_0821.md) | Australian PM asks AI companies to help fight AI-driven cyberattacks |
 | 07:59 | 11 | [2026-12-14_0759.md](2026-12-14_0759.md) | Android 17 раньше срока: смартфоны OnePlus Nord 5 и Nord CE5 получили стабильную ColorOS… |
 | 07:33 | 3 | [2026-12-14_0733.md](2026-12-14_0733.md) | Windows 11 занижает частоту процессора: Microsoft признала ошибку, но исправления пока нет |
