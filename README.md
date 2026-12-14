@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **22** digests · **92** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **23** digests · **100** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:04 | 8 | [2026-12-14_1204.md](2026-12-14_1204.md) | Is AI a savior for newsrooms or a trust-killer? The journalism jury is out \| Margaret Sul… |
 | 11:40 | 8 | [2026-12-14_1140.md](2026-12-14_1140.md) | TCS Opens First European Gemini Experience Centre in London |
 | 11:21 | 9 | [2026-12-14_1121.md](2026-12-14_1121.md) | Kontrolle statt Wachstum: Ermittlungen in Shanghai verunsichern Chinas KI-Branche |
 | 10:53 | 1 | [2026-12-14_1053.md](2026-12-14_1053.md) | Aus Firmware: KI-Agent extrahiert ein Dutzend HDCP-Schlüssel |
