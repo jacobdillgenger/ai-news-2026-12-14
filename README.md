@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **14** digests · **52** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **15** digests · **59** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:13 | 7 | [2026-12-14_0913.md](2026-12-14_0913.md) | От диагностики до упражнений: в Яндексе разработали ИИ-логопеда для детей и взрослых |
 | 08:44 | 5 | [2026-12-14_0844.md](2026-12-14_0844.md) | Глобальный сбой произошёл в работе WhatsApp, I\*\*\*\*\*\*\*m и других сервисов M\*\*a |
 | 08:21 | 4 | [2026-12-14_0821.md](2026-12-14_0821.md) | Australian PM asks AI companies to help fight AI-driven cyberattacks |
 | 07:59 | 11 | [2026-12-14_0759.md](2026-12-14_0759.md) | Android 17 раньше срока: смартфоны OnePlus Nord 5 и Nord CE5 получили стабильную ColorOS… |
