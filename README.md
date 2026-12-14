@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **41** digests · **241** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **42** digests · **256** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:36 | 15 | [2026-12-14_1936.md](2026-12-14_1936.md) | Dario Amodei Admits Top AI Labs Have No Idea How Frontier Models Actually Work |
 | 19:18 | 15 | [2026-12-14_1918.md](2026-12-14_1918.md) | Apple is delaying Siri Recap and Live Rewind |
 | 18:49 | 10 | [2026-12-14_1849.md](2026-12-14_1849.md) | Учёные за 7 дней получили клетки, способные восстанавливать миелин в человеческом мозге |
 | 18:28 | 6 | [2026-12-14_1828.md](2026-12-14_1828.md) | OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” |
