@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **50** digests · **321** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **51** digests · **324** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:36 | 3 | [2026-12-14_2336.md](2026-12-14_2336.md) | OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac |
 | 23:08 | 9 | [2026-12-14_2308.md](2026-12-14_2308.md) | UN scientific panel lists 10 ways AI puts children’s rights at risk |
 | 22:45 | 4 | [2026-12-14_2245.md](2026-12-14_2245.md) | Morse code benchmark puts brain-inspired AI's sense of timing to the test |
 | 22:16 | 1 | [2026-12-14_2216.md](2026-12-14_2216.md) | Court docs detail Meta's plans to buy millions of dollars worth of books for AI training |
