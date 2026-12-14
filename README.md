@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **40** digests · **226** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **41** digests · **241** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:18 | 15 | [2026-12-14_1918.md](2026-12-14_1918.md) | Apple is delaying Siri Recap and Live Rewind |
 | 18:49 | 10 | [2026-12-14_1849.md](2026-12-14_1849.md) | Учёные за 7 дней получили клетки, способные восстанавливать миелин в человеческом мозге |
 | 18:28 | 6 | [2026-12-14_1828.md](2026-12-14_1828.md) | OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” |
 | 18:05 | 12 | [2026-12-14_1805.md](2026-12-14_1805.md) | OpenAI am Scheideweg: Neues KI-Modell soll frischen Schwung in schwächelnde Geschäfte bri… |
