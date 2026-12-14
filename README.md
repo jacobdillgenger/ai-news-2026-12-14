@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **17** digests · **66** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **18** digests · **68** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:19 | 2 | [2026-12-14_1019.md](2026-12-14_1019.md) | Исправлены десятки уязвимостей: Samsung выпустила важное обновление One UI 9 для Galaxy S… |
 | 09:54 | 5 | [2026-12-14_0954.md](2026-12-14_0954.md) | 8 млн читателей и бум аудиокниг: чем запомнился год в «Яндекс Книгах» |
 | 09:31 | 2 | [2026-12-14_0931.md](2026-12-14_0931.md) | State of CMS: Webprofis setzen auf KI und kehren Wordpress den Rücken |
 | 09:13 | 7 | [2026-12-14_0913.md](2026-12-14_0913.md) | От диагностики до упражнений: в Яндексе разработали ИИ-логопеда для детей и взрослых |
