@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **16** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:11 | 2 | [2026-12-14_0611.md](2026-12-14_0611.md) | ‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets with O… |
 | 05:52 | 3 | [2026-12-14_0552.md](2026-12-14_0552.md) | Anthropic boss says 'we don't know how' AI models work |
 | 05:27 | 5 | [2026-12-14_0527.md](2026-12-14_0527.md) | Neue Mobilfunk-Technologie: Telekom schaltet KI-Assistenten in Handytelefonate |
 | 04:58 | 2 | [2026-12-14_0458.md](2026-12-14_0458.md) | Frontier AI companies are running a mafia-style protection racket - we need urgent govern… |
