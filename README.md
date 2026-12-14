@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **46** digests · **299** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **47** digests · **307** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:53 | 8 | [2026-12-14_2153.md](2026-12-14_2153.md) | ByteDance’s new 3D model builds objects robots can take apart |
 | 21:23 | 11 | [2026-12-14_2123.md](2026-12-14_2123.md) | New AI system may shed light on the invisible mechanics of how human bodies move |
 | 20:54 | 10 | [2026-12-14_2054.md](2026-12-14_2054.md) | OpenAI’s Skydive lets ChatGPT run your Mac by voice at human speed |
 | 20:33 | 11 | [2026-12-14_2033.md](2026-12-14_2033.md) | Apple says Siri Recap and Live Rewind won’t ship with its latest software update |
