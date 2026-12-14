@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **43** digests · **267** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **44** digests · **278** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:33 | 11 | [2026-12-14_2033.md](2026-12-14_2033.md) | Apple says Siri Recap and Live Rewind won’t ship with its latest software update |
 | 20:03 | 11 | [2026-12-14_2003.md](2026-12-14_2003.md) | OpenAI claims ChatGPT will use your computer faster than you can with Skydive |
 | 19:36 | 15 | [2026-12-14_1936.md](2026-12-14_1936.md) | Dario Amodei Admits Top AI Labs Have No Idea How Frontier Models Actually Work |
 | 19:18 | 15 | [2026-12-14_1918.md](2026-12-14_1918.md) | Apple is delaying Siri Recap and Live Rewind |
