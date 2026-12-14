@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **25** digests · **115** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **26** digests · **121** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:27 | 6 | [2026-12-14_1327.md](2026-12-14_1327.md) | Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lo… |
 | 13:00 | 8 | [2026-12-14_1300.md](2026-12-14_1300.md) | Study casts new light on how users build trust in emotional support from generative AI |
 | 12:30 | 7 | [2026-12-14_1230.md](2026-12-14_1230.md) | MIT: Roboter navigiert ohne GPS mittels geografischer Kartierung |
 | 12:04 | 8 | [2026-12-14_1204.md](2026-12-14_1204.md) | Is AI a savior for newsrooms or a trust-killer? The journalism jury is out \| Margaret Sul… |
