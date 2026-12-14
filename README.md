@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **49** digests · **312** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **50** digests · **321** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:08 | 9 | [2026-12-14_2308.md](2026-12-14_2308.md) | UN scientific panel lists 10 ways AI puts children’s rights at risk |
 | 22:45 | 4 | [2026-12-14_2245.md](2026-12-14_2245.md) | Morse code benchmark puts brain-inspired AI's sense of timing to the test |
 | 22:16 | 1 | [2026-12-14_2216.md](2026-12-14_2216.md) | Court docs detail Meta's plans to buy millions of dollars worth of books for AI training |
 | 21:53 | 8 | [2026-12-14_2153.md](2026-12-14_2153.md) | ByteDance’s new 3D model builds objects robots can take apart |
