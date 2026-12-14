@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **11** digests · **32** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **12** digests · **43** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:59 | 11 | [2026-12-14_0759.md](2026-12-14_0759.md) | Android 17 раньше срока: смартфоны OnePlus Nord 5 и Nord CE5 получили стабильную ColorOS… |
 | 07:33 | 3 | [2026-12-14_0733.md](2026-12-14_0733.md) | Windows 11 занижает частоту процессора: Microsoft признала ошибку, но исправления пока нет |
 | 07:16 | 5 | [2026-12-14_0716.md](2026-12-14_0716.md) | Не нужны ни Windows, ни Linux, ни даже SSD: разработчик запустил ИИ-модель Qwen на 9 млрд… |
 | 06:58 | 4 | [2026-12-14_0658.md](2026-12-14_0658.md) | В Samsung One UI 9.5 для смартфонов Galaxy обнаружили новую функцию — запись звонков в Wh… |
