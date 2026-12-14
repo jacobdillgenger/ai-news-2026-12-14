@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **4** digests · **8** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **5** digests · **13** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:27 | 5 | [2026-12-14_0527.md](2026-12-14_0527.md) | Neue Mobilfunk-Technologie: Telekom schaltet KI-Assistenten in Handytelefonate |
 | 04:58 | 2 | [2026-12-14_0458.md](2026-12-14_0458.md) | Frontier AI companies are running a mafia-style protection racket - we need urgent govern… |
 | 04:32 | 1 | [2026-12-14_0432.md](2026-12-14_0432.md) | Human Votes Put HappyWan First on Six Artificial Analysis Video Boards |
 | 02:51 | 3 | [2026-12-14_0251.md](2026-12-14_0251.md) | Microsoft Reports Azure Storage Recovery with Manual Work Outstanding |
