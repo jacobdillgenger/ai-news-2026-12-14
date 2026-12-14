@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **29** digests · **138** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **30** digests · **145** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:04 | 7 | [2026-12-14_1504.md](2026-12-14_1504.md) | Tetris vs. KI: Wie Spielklassiker Cyberangriffe abwehren können |
 | 14:35 | 5 | [2026-12-14_1435.md](2026-12-14_1435.md) | Астрономы обнаружили кандидата в сверхмассивные нейтронные звёзды массой 2,2 Солнца |
 | 14:19 | 7 | [2026-12-14_1419.md](2026-12-14_1419.md) | Meta kauft für geheimes KI-Buchprojekt zeitweise den weltweiten Scanner-Markt leer |
 | 13:51 | 5 | [2026-12-14_1351.md](2026-12-14_1351.md) | Claude für den Desktop: Anthropic testet ge­meinsame Oberfläche für Chat und Code |
