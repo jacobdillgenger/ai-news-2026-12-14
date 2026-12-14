@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **38** digests · **210** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **39** digests · **216** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:28 | 6 | [2026-12-14_1828.md](2026-12-14_1828.md) | OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” |
 | 18:05 | 12 | [2026-12-14_1805.md](2026-12-14_1805.md) | OpenAI am Scheideweg: Neues KI-Modell soll frischen Schwung in schwächelnde Geschäfte bri… |
 | 17:44 | 8 | [2026-12-14_1744.md](2026-12-14_1744.md) | Anthropic says Claude has settled the invariant subspace problem |
 | 17:17 | 9 | [2026-12-14_1717.md](2026-12-14_1717.md) | DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded… |
