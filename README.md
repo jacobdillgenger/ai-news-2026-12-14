@@ -1,10 +1,11 @@
 # AI News · 14 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **16** digests · **61** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **17** digests · **66** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:54 | 5 | [2026-12-14_0954.md](2026-12-14_0954.md) | 8 млн читателей и бум аудиокниг: чем запомнился год в «Яндекс Книгах» |
 | 09:31 | 2 | [2026-12-14_0931.md](2026-12-14_0931.md) | State of CMS: Webprofis setzen auf KI und kehren Wordpress den Rücken |
 | 09:13 | 7 | [2026-12-14_0913.md](2026-12-14_0913.md) | От диагностики до упражнений: в Яндексе разработали ИИ-логопеда для детей и взрослых |
 | 08:44 | 5 | [2026-12-14_0844.md](2026-12-14_0844.md) | Глобальный сбой произошёл в работе WhatsApp, I\*\*\*\*\*\*\*m и других сервисов M\*\*a |
